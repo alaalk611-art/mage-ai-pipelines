@@ -1,0 +1,234 @@
+[
+    {
+        "Discount_ID": 0,
+        "Discount_amount": 0,
+        "Discount_name": "No Discount",
+        "Discount_MediaType": "",
+        "Discount_Launch_Date": "",
+        "Discount_End_Date": ""
+    },
+    {
+        "Discount_ID": 1,
+        "Discount_amount": 0.002,
+        "Discount_name": "Discount Offer 1",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2015-06-11",
+        "Discount_End_Date": "09-10-2015"
+    },
+    {
+        "Discount_ID": 2,
+        "Discount_amount": 0.07,
+        "Discount_name": "Discount Offer 2",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2014-07-31",
+        "Discount_End_Date": "28-11-2014"
+    },
+    {
+        "Discount_ID": 3,
+        "Discount_amount": 0.1,
+        "Discount_name": "Discount Offer 3",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2014-10-04",
+        "Discount_End_Date": "01-02-2015"
+    },
+    {
+        "Discount_ID": 4,
+        "Discount_amount": 0.15,
+        "Discount_name": "Discount Offer 4",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2013-07-27",
+        "Discount_End_Date": "24-11-2023"
+    },
+    {
+        "Discount_ID": 5,
+        "Discount_amount": 0.155,
+        "Discount_name": "Discount Offer 5",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2012-10-18",
+        "Discount_End_Date": "15-02-2023"
+    },
+    {
+        "Discount_ID": 6,
+        "Discount_amount": 0.17,
+        "Discount_name": "Discount Offer 6",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2015-10-09",
+        "Discount_End_Date": "06-02-2016"
+    },
+    {
+        "Discount_ID": 7,
+        "Discount_amount": 0.2,
+        "Discount_name": "Discount Offer 7",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2013-03-23",
+        "Discount_End_Date": "21-07-2013"
+    },
+    {
+        "Discount_ID": 8,
+        "Discount_amount": 0.202,
+        "Discount_name": "Discount Offer 8",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2015-07-17",
+        "Discount_End_Date": "14-11-2015"
+    },
+    {
+        "Discount_ID": 9,
+        "Discount_amount": 0.25,
+        "Discount_name": "Discount Offer 9",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2012-09-06",
+        "Discount_End_Date": "04-01-2013"
+    },
+    {
+        "Discount_ID": 10,
+        "Discount_amount": 0.27,
+        "Discount_name": "Discount Offer 10",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2012-08-28",
+        "Discount_End_Date": "26-12-2013"
+    },
+    {
+        "Discount_ID": 11,
+        "Discount_amount": 0.3,
+        "Discount_name": "Discount Offer 11",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2013-05-12",
+        "Discount_End_Date": "09-09-2013"
+    },
+    {
+        "Discount_ID": 12,
+        "Discount_amount": 0.32,
+        "Discount_name": "Discount Offer 12",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2013-02-15",
+        "Discount_End_Date": "15-06-2013"
+    },
+    {
+        "Discount_ID": 13,
+        "Discount_amount": 0.35,
+        "Discount_name": "Discount Offer 13",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2012-01-14",
+        "Discount_End_Date": "13-05-2012"
+    },
+    {
+        "Discount_ID": 14,
+        "Discount_amount": 0.37,
+        "Discount_name": "Discount Offer 14",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2015-01-12",
+        "Discount_End_Date": "12-05-2015"
+    },
+    {
+        "Discount_ID": 15,
+        "Discount_amount": 0.4,
+        "Discount_name": "Discount Offer 15",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2015-10-24",
+        "Discount_End_Date": "21-02-2016"
+    },
+    {
+        "Discount_ID": 16,
+        "Discount_amount": 0.402,
+        "Discount_name": "Discount Offer 16",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2012-07-23",
+        "Discount_End_Date": "20-11-2012"
+    },
+    {
+        "Discount_ID": 17,
+        "Discount_amount": 0.45,
+        "Discount_name": "Discount Offer 17",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2015-07-06",
+        "Discount_End_Date": "03-11-2015"
+    },
+    {
+        "Discount_ID": 18,
+        "Discount_amount": 0.45,
+        "Discount_name": "Discount Offer 18",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2012-03-23",
+        "Discount_End_Date": "21-07-2012"
+    },
+    {
+        "Discount_ID": 19,
+        "Discount_amount": 0.47,
+        "Discount_name": "Discount Offer 19",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2012-01-20",
+        "Discount_End_Date": "19-05-2013"
+    },
+    {
+        "Discount_ID": 20,
+        "Discount_amount": 0.5,
+        "Discount_name": "Discount Offer 20",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2011-08-16",
+        "Discount_End_Date": "14-11-2012"
+    },
+    {
+        "Discount_ID": 21,
+        "Discount_amount": 0.55,
+        "Discount_name": "Discount Offer 21",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2016-01-31",
+        "Discount_End_Date": "30-05-2016"
+    },
+    {
+        "Discount_ID": 22,
+        "Discount_amount": 0.57,
+        "Discount_name": "Discount Offer 22",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2011-11-22",
+        "Discount_End_Date": "21-03-2012"
+    },
+    {
+        "Discount_ID": 23,
+        "Discount_amount": 0.6,
+        "Discount_name": "Discount Offer 23",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2012-11-09",
+        "Discount_End_Date": "03-09-2013"
+    },
+    {
+        "Discount_ID": 24,
+        "Discount_amount": 0.602,
+        "Discount_name": "Discount Offer 24",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2014-04-29",
+        "Discount_End_Date": "27-08-2014"
+    },
+    {
+        "Discount_ID": 25,
+        "Discount_amount": 0.65,
+        "Discount_name": "Discount Offer 25",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2011-07-12",
+        "Discount_End_Date": "11-09-2012"
+    },
+    {
+        "Discount_ID": 26,
+        "Discount_amount": 0.7,
+        "Discount_name": "Discount Offer 26",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2014-03-19",
+        "Discount_End_Date": "07-07-2015"
+    },
+    {
+        "Discount_ID": 27,
+        "Discount_amount": 0.8,
+        "Discount_name": "Discount Offer 27",
+        "Discount_MediaType": "In-store",
+        "Discount_Launch_Date": "2014-08-15",
+        "Discount_End_Date": "13-12-2015"
+    },
+    {
+        "Discount_ID": 28,
+        "Discount_amount": 0.85,
+        "Discount_name": "Discount Offer 28",
+        "Discount_MediaType": "Online",
+        "Discount_Launch_Date": "2014-10-02",
+        "Discount_End_Date": "30-01-2015"
+    }
+]
